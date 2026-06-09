@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>ILIA ONE | Precisión Indiscutible</title>
+    
+    <!-- CDNs -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface": "#141313",
+                        "surface-dim": "#141313",
+                        "surface-bright": "#3a3939",
+                        "surface-container-lowest": "#0e0e0e",
+                        "surface-container-low": "#1c1b1b",
+                        "surface-container": "#201f1f",
+                        "surface-container-high": "#2b2a2a",
+                        "surface-container-highest": "#353434",
+                        "on-surface": "#e5e2e1",
+                        "on-surface-variant": "#c4c7c7",
+                        "inverse-surface": "#e5e2e1",
+                        "inverse-on-surface": "#313030",
+                        "outline": "#8e9192",
+                        "outline-variant": "#444748",
+                        "surface-tint": "#c9c6c5",
+                        "primary": "#c9c6c5",
+                        "on-primary": "#313030",
+                        "primary-container": "#0a0a0a",
+                        "on-primary-container": "#7b7979",
+                        "inverse-primary": "#5f5e5e",
+                        "secondary": "#f9bc51",
+                        "on-secondary": "#432c00",
+                        "secondary-container": "#bc871e",
+                        "on-secondary-container": "#3a2600",
+                        "tertiary": "#cac6c3",
+                        "on-tertiary": "#32302f",
+                        "tertiary-container": "#0b0a09",
+                        "on-tertiary-container": "#7c7977",
+                        "error": "#ffb4ab",
+                        "on-error": "#690005",
+                        "error-container": "#93000a",
+                        "on-error-container": "#ffdad6",
+                        "primary-fixed": "#e5e2e1",
+                        "primary-fixed-dim": "#c9c6c5",
+                        "on-primary-fixed": "#1c1b1b",
+                        "on-primary-fixed-variant": "#474646",
+                        "secondary-fixed": "#ffdeac",
+                        "secondary-fixed-dim": "#f9bc51",
+                        "on-secondary-fixed": "#281900",
+                        "on-secondary-fixed-variant": "#604100",
+                        "tertiary-fixed": "#e6e1df",
+                        "tertiary-fixed-dim": "#cac6c3",
+                        "on-tertiary-fixed": "#1d1b1a",
+                        "on-tertiary-fixed-variant": "#484645",
+                        "background": "#141313",
+                        "on-background": "#e5e2e1",
+                        "surface-variant": "#353434",
+                        "titanium-grey": "#4A4A4A",
+                        "raw-white": "#F0EDE8"
+                    },
+                    fontFamily: {
+                        "body-lg": ["Space Mono"],
+                        "data-point": ["Space Mono"],
+                        "body-md": ["Space Mono"],
+                        "technical-label": ["Space Mono"],
+                        "headline-xl": ["Bebas Neue"],
+                        "headline-md": ["Bebas Neue"],
+                        "headline-lg-mobile": ["Bebas Neue"],
+                        "headline-lg": ["Bebas Neue"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+            background-color: #0d0d0d;
+        }
+        body {
+            font-family: 'Space Mono', monospace;
+            background-color: #0d0d0d;
+            color: #F0EDE8;
+            overflow-x: hidden;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0d0d0d;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333333;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #f9bc51;
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(249, 188, 81, 0.25);
+        }
+        .text-glow-strong {
+            text-shadow: 0 0 32px rgba(249, 188, 81, 0.45);
+        }
+    </style>
+</head>
+<body class="selection:bg-secondary selection:text-black">
+
+    <!-- Top Glow Header Accent Bar -->
+    <div class="fixed top-0 inset-x-0 h-1 bg-gradient-to-r from-secondary/50 via-raw-white/30 to-secondary/10 z-50"></div>
+
+    <!-- Top Bar Navigation Menu -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full z-40 transition-all duration-300 border-b border-transparent py-5">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-16 flex justify-between items-center w-full">
+            <button onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" class="font-headline-md text-3xl tracking-[0.25em] text-secondary text-glow-strong hover:scale-105 active:scale-95 transition-all text-left outline-none bg-transparent border-0 cursor-pointer">
+                ILIA ONE
+            </button>
+            <div class="hidden lg:flex items-center gap-10">
+                <button onclick="scrollToSection('concepto')" class="font-technical-label text-[10px] tracking-[0.2em] text-[#c4c7c7] hover:text-[#F0EDE8] transition-all bg-transparent border-0 cursor-pointer">CONCEPTO</button>
+                <button onclick="scrollToSection('specs')" class="font-technical-label text-[10px] tracking-[0.2em] text-[#c4c7c7] hover:text-[#F0EDE8] transition-all bg-transparent border-0 cursor-pointer">ESPECIFICACIONES</button>
+                <button onclick="scrollToSection('experience')" class="font-technical-label text-[10px] tracking-[0.2em] text-[#c4c7c7] hover:text-[#F0EDE8] transition-all bg-transparent border-0 cursor-pointer">EXPERIENCIA</button>
+                <button onclick="scrollToSection('contact')" class="font-technical-label text-[10px] tracking-[0.2em] text-[#c4c7c7] hover:text-[#F0EDE8] transition-all bg-transparent border-0 cursor-pointer">CONTACTO</button>
+            </div>
+            <button onclick="scrollToSection('contact')" class="font-technical-label text-[11px] font-bold tracking-[0.15em] px-6 py-2.5 border border-secondary text-secondary hover:bg-[#F0EDE8] hover:text-black hover:border-[#F0EDE8] transition-all duration-300 active:scale-95 bg-transparent">
+                RESERVAR
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SCROLLING SECTION (300vh heights) -->
+    <section id="concepto" class="relative h-[300vh] bg-[#0c0c0c] select-none">
+        
+        <!-- Sticky Framerate Viewer viewport -->
+        <div class="sticky top-0 h-screen w-full overflow-hidden flex items-center justify-center">
+            
+            <!-- Atmospheric Dark Shadows -->
+            <div class="absolute inset-0 bg-[#0d0d0d]">
+                <div class="absolute top-[40%] right-[10%] w-[40vw] h-[40vh] rounded-full bg-secondary/5 blur-[120px] pointer-events-none"></div>
+                <div class="absolute bottom-[20%] left-[5%] w-[30vw] h-[30vh] rounded-full bg-raw-white/2 blur-[100px] pointer-events-none"></div>
+            </div>
+
+            <!-- LOADING OVERLAY CAPTURE -->
+            <div id="loader-overlay" class="absolute inset-0 z-50 flex flex-col items-center justify-center bg-[#0d0d0d] px-6 text-center">
+                <div class="w-full max-w-md border border-titanium-grey p-8 relative flex flex-col items-center bg-[#111111]/90">
+                    <div class="absolute top-0 left-4 -translate-y-1/2 bg-[#0d0d0d] px-2 font-mono text-[10px] text-secondary tracking-widest uppercase">
+                        SYSTEM_INIT // ILIA ONE
+                    </div>
+                    <div class="w-12 h-12 border-2 border-secondary/10 border-t-secondary animate-spin mb-6"></div>
+                    <span class="font-headline text-3xl tracking-widest text-[#F0EDE8] uppercase mb-1 font-headline-md">
+                        PREPARANDO EXPERIENCIA NARRATIVA
+                    </span>
+                    <span class="font-mono text-xs text-secondary mb-4 tracking-wider">
+                        DECODING HARDWARE CHASSIS FRAMES
+                    </span>
+                    <div class="w-full bg-[#1c1c1c] h-1 mb-2 overflow-hidden relative border border-white/5">
+                        <div id="loader-bar" class="bg-secondary h-full w-0 transition-all duration-150"></div>
+                    </div>
+                    <div class="flex justify-between w-full font-mono text-[11px] text-on-surface-variant">
+                        <span>[ FRAMEWORK_READY ]</span>
+                        <span id="loader-pct" class="text-secondary tracking-widest">0%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soft desktop and mobile split side separation grids -->
+            <div class="absolute inset-y-0 left-0 w-full lg:w-[60%] bg-gradient-to-r from-[#0d0d0d] via-[#0d0d0d] via-[#0d0d0d]/90 to-transparent pointer-events-none z-20 hidden lg:block"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0d0d0d] via-transparent to-[#0d0d0d]/40 block lg:hidden pointer-events-none z-20"></div>
+
+            <!-- INTERACTIVE CANVAS SYSTEM CONTAINER -->
+            <div id="media-viewport" class="absolute right-0 top-0 w-full lg:w-1/2 h-screen overflow-hidden z-10 bg-[#0d0d0d]">
+                <!-- Interactive Scroll Render Canvas -->
+                <canvas id="scroll-canvas" class="absolute inset-0 w-full h-full object-contain pointer-events-none hidden"></canvas>
+                
+                <!-- Pure Static Fallback Element -->
+                <img id="fallback-img" alt="ILIA ONE Render" class="absolute inset-0 w-full h-full object-contain select-none opacity-80" src="https://csvbowexhnevprimhiwf.supabase.co/storage/v1/object/public/Ilia/intro.webp" referrerpolicy="no-referrer"/>
+
+                <div class="absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-[#0d0d0d] to-transparent pointer-events-none z-20 hidden lg:block"></div>
+                <div class="absolute inset-x-0 bottom-0 h-[25vh] bg-gradient-to-t from-[#0d0d0d] to-transparent pointer-events-none z-20"></div>
+                <div class="absolute inset-x-0 top-0 h-[15vh] bg-gradient-to-b from-[#0d0d0d]/80 to-transparent pointer-events-none z-20"></div>
+            </div>
+
+            <!-- COGNITIVE OVERLAYS (Left Aligned Text Content) -->
+            <div class="relative z-30 w-full max-w-[1440px] mx-auto px-6 md:px-16 flex flex-col justify-center pointer-events-none">
+                <div class="w-full lg:w-1/2 max-w-xl flex flex-col items-start pt-16 lg:pt-0 pointer-events-auto">
+                    
+                    <!-- Progress meter -->
+                    <div class="flex items-center gap-3 mb-6 font-mono text-[11px]">
+                        <span class="text-secondary/70 tracking-widest text-[9px] font-bold">PROGRESS_STATUS:</span>
+                        <div class="w-24 bg-[#222] h-[2px] relative overflow-hidden border border-white/5">
+                            <div id="narrative-progress-bar" class="bg-secondary h-full w-0 transition-colors"></div>
+                        </div>
+                        <span id="narrative-progress-text" class="text-secondary font-mono tracking-wider text-[10px]">0%</span>
+                    </div>
+
+                    <!-- ACTIVE NARRATIVE MODULES PANEL (PHASE 0, 1, 2) -->
+                    <div id="narrative-container" class="relative min-h-[360px] w-full">
+                        
+                        <!-- Phase 0: Intro (Initial) -->
+                        <div id="phase-0" class="narrative-block flex flex-col items-start transition-all duration-300 transform opacity-100 translate-y-0">
+                            <span class="font-mono text-[11px] tracking-[0.15em] text-secondary mb-4 uppercase flex items-center gap-2">
+                                <span class="material-symbols-outlined text-[13px] fill-1 text-secondary">spark</span>
+                                EDICIÓN LIMITADA · COLEC_2026
+                            </span>
+                            <h1 class="flex flex-col mb-6 font-headline leading-[0.85] text-left">
+                                <span class="font-headline-xl text-5xl md:text-8xl lg:text-[110px] tracking-wide text-raw-white">ILIA ONE.</span>
+                                <span class="font-headline-xl text-5xl md:text-8xl lg:text-[110px] tracking-wide text-raw-white">FORJADO PARA</span>
+                                <span class="font-headline-xl text-5xl md:text-8xl lg:text-[110px] tracking-wide text-secondary text-glow">INDISCUTIBLES.</span>
+                            </h1>
+                            <p class="font-mono text-sm text-[14px] leading-relaxed text-on-surface-variant opacity-75 max-w-[480px] mb-8">
+                                Un smartphone de ingeniería monolítica inspirado en la tenacidad de la victoria y estructurado con titanio aeroespacial de grado 5.
+                            </p>
+                            <div class="flex flex-wrap gap-4 w-full sm:w-auto">
+                                <button onclick="scrollToSection('contact')" class="bg-secondary text-background font-mono text-[12px] font-bold px-8 py-4 hover:bg-raw-white hover:text-black transition-all duration-300 active:scale-95 text-center flex-1 sm:flex-initial">
+                                    DESCUBRIR ILIA ONE
+                                </button>
+                                <button onclick="scrollToSection('specs')" class="border border-titanium-grey text-on-surface hover:border-secondary hover:text-secondary font-mono text-[12px] font-bold px-8 py-4 transition-all duration-300 text-center flex-1 sm:flex-initial bg-transparent">
+                                    ESPECIFICACIONES
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Phase 1: Construction Specs (Middle-scroll) -->
+                        <div id="phase-1" class="narrative-block hidden flex flex-col items-start transition-all duration-300 transform opacity-0 translate-y-4">
+                            <span class="font-mono text-[11px] tracking-[0.15em] text-secondary mb-4 uppercase flex items-center gap-2">
+                                <span class="material-symbols-outlined text-[14px] text-secondary">tune</span>
+                                ENSAMBLAJE DE PRECISIÓN MILITAR
+                            </span>
+                            <h1 class="flex flex-col mb-6 font-headline leading-[0.85] text-left">
+                                <span class="font-headline-xl text-4xl md:text-7xl lg:text-[90px] tracking-wide text-raw-white">CONSTRUCCIÓN</span>
+                                <span class="font-headline-xl text-4xl md:text-7xl lg:text-[90px] tracking-wide text-secondary text-glow">MONOLÍTICA</span>
+                            </h1>
+                            <p class="font-mono text-sm text-[14px] leading-relaxed text-on-surface-variant opacity-75 max-w-[480px] mb-6">
+                                Alineación simétrica de 4 capas protectoras de cristal de zafiro blindando el procesador neuronal de vanguardia e integrando el disipador térmico.
+                            </p>
+                            <div class="grid grid-cols-2 gap-4 w-full max-w-[460px] border border-titanium-grey/40 p-4 bg-surface-container-lowest/80 select-none">
+                                <div class="border-r border-titanium-grey/20 pr-4">
+                                    <div class="font-mono text-[10px] text-secondary tracking-widest uppercase">CHASSIS_WEIGHT</div>
+                                    <div class="font-headline text-3xl text-raw-white tracking-widest mt-1 font-headline-md">182 GRAMOS</div>
+                                    <div class="font-mono text-[10px] text-on-surface-variant/50">TITANIO GRADO 5</div>
+                                </div>
+                                <div class="pl-4">
+                                    <div class="font-mono text-[10px] text-secondary tracking-widest uppercase">HELENIC_CORE</div>
+                                    <div class="font-headline text-3xl text-raw-white tracking-widest mt-1 font-headline-md">ILIA A1 CHIP</div>
+                                    <div class="font-mono text-[10px] text-on-surface-variant/50">4NM NEURAL CORES</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Phase 2: Active Combat Branding (High-scroll) -->
+                        <div id="phase-2" class="narrative-block hidden flex flex-col items-start transition-all duration-300 transform opacity-0 translate-y-4">
+                            <span class="font-mono text-[11px] tracking-[0.15em] text-secondary mb-4 uppercase flex items-center gap-2">
+                                <span class="material-symbols-outlined text-[14px] text-secondary">military_tech</span>
+                                PULIDO EN EL OCTÁGONO
+                            </span>
+                            <h1 class="flex flex-col mb-6 font-headline leading-[0.85] text-left">
+                                <span class="font-headline-xl text-4xl md:text-7xl lg:text-[90px] tracking-wide text-raw-white">EL DISPOSITIVO</span>
+                                <span class="font-headline-xl text-4xl md:text-7xl lg:text-[90px] tracking-wide text-secondary text-glow">DEL CAMPEÓN</span>
+                            </h1>
+                            <p class="font-mono text-sm text-[14px] leading-relaxed text-on-surface-variant opacity-75 max-w-[480px] mb-8">
+                                Personalización opcional grabada con la herencia de Ilia Topuria. Un diseño que no admite concesiones ni titubeos.
+                            </p>
+                            <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+                                <button onclick="scrollToSection('contact')" class="bg-secondary text-background font-mono text-[12px] font-bold px-8 py-4 hover:bg-raw-white hover:text-black transition-all duration-300 active:scale-95 text-center flex items-center justify-center gap-3 text-glow">
+                                    RESERVAR TU ILIA ONE
+                                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                                </button>
+                                <button onclick="scrollToSection('specs')" class="border border-titanium-grey text-on-surface hover:border-secondary hover:text-secondary font-mono text-[12px] font-bold px-8 py-4 transition-all duration-300 text-center bg-transparent">
+                                    VER RENDIMIENTO
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Scroll indicator bubble -->
+            <div id="scroll-indicator" class="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center pointer-events-none transition-opacity duration-300">
+                <span class="font-mono text-[10px] text-secondary tracking-[0.2em] uppercase mb-2">HACER SCROLL PARA NARRACIÓN</span>
+                <span class="material-symbols-outlined text-secondary animate-bounce text-xl">keyboard_double_arrow_down</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- INTERACTIVE SPECTACULAR SPECS COMPONENT -->
+    <section id="specs" class="py-24 bg-[#080808] border-t border-titanium-grey/25 select-none scroll-mt-24">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-16">
+            
+            <!-- SECTION HEADER -->
+            <div class="flex flex-col mb-16">
+                <span class="font-mono text-[11px] tracking-[0.2em] text-secondary mb-2 uppercase flex items-center gap-2">
+                    <span class="material-symbols-outlined text-[14px] text-secondary">brightness_low</span>
+                    RENDIMIENTO Y FISICIDAD // INGENIERÍA
+                </span>
+                <h2 class="font-headline text-5xl md:text-7xl text-raw-white tracking-widest leading-none font-headline-lg">
+                    ESPECIFICACIONES EXTREMAS
+                </h2>
+                <div class="h-[1px] bg-gradient-to-r from-secondary/40 via-titanium-grey/20 to-transparent w-full mt-4"></div>
+            </div>
+
+            <!-- SPEC GRID SYSTEMS -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- LEFT SPEC ROWS (SPAN 7) -->
+                <div class="lg:col-span-7 flex flex-col space-y-2">
+                    <p class="font-mono text-xs text-on-surface-variant/75 mb-4 uppercase tracking-wider">
+                        [ SELECCIONE UNA CARACTERÍSTICA PARA MOSTRAR SU FISICIDAD DETALLADA ]
+                    </p>
+                    
+                    <div id="spec-rows-container" class="border border-titanium-grey/30 bg-[#0d0d0d] divide-y divide-titanium-grey/20">
+                        <!-- Dynamic generated spec list items go here -->
+                    </div>
+                </div>
+
+                <!-- RIGHT HUD DISPLAY INTERACTIVE CAPTURE (SPAN 5) -->
+                <div class="lg:col-span-5 lg:sticky lg:top-24">
+                    <div id="specs-hud-card" class="border border-secondary/35 bg-[#0a0a0a] p-6 relative flex flex-col min-h-[460px] shadow-[0_0_50px_rgba(249,188,81,0.06)]">
+                        
+                        <!-- Brutalist Corner Accents -->
+                        <div class="absolute -top-[1px] -left-[1px] w-3 h-3 border-t-2 border-l-2 border-secondary"></div>
+                        <div class="absolute -top-[1px] -right-[1px] w-3 h-3 border-t-2 border-r-2 border-secondary"></div>
+                        <div class="absolute -bottom-[1px] -left-[1px] w-3 h-3 border-b-2 border-l-2 border-secondary"></div>
+                        <div class="absolute -bottom-[1px] -right-[1px] w-3 h-3 border-b-2 border-r-2 border-secondary"></div>
+
+                        <!-- HUD Card Title -->
+                        <div class="flex items-center justify-between border-b border-titanium-grey/20 pb-4 mb-6">
+                            <div class="flex items-center gap-3">
+                                <div class="p-2 border border-secondary/20 bg-secondary/10">
+                                    <span id="hud-icon" class="material-symbols-outlined text-secondary text-2xl">visibility</span>
+                                </div>
+                                <div class="text-left">
+                                    <div class="font-mono text-[9px] text-secondary tracking-widest uppercase">DETAIL_MODULE // ONLINE</div>
+                                    <div id="hud-title" class="font-headline text-2xl tracking-widest text-[#F0EDE8] uppercase font-headline-md">
+                                        INGENIERÍA VISUAL
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="hud-sn" class="font-mono text-[10px] text-white/40 tracking-wider">
+                                S/N: ILIA-01
+                            </div>
+                        </div>
+
+                        <!-- Detailed descriptive string -->
+                        <p id="hud-description" class="font-mono text-xs md:text-sm text-on-surface-variant/90 leading-relaxed mb-6 text-left">
+                            Panel LTPO ultrabrillante con atenuación de alta frecuencia y cristal blindado de nanocristales.
+                        </p>
+
+                        <!-- Mathematical key points grid parameters -->
+                        <div class="flex flex-col space-y-3 mb-6 bg-surface-container-lowest/70 border border-titanium-grey/15 p-4 uppercase text-left">
+                            <div class="font-mono text-[9px] text-secondary tracking-widest mb-1">RAW_METRICS_DUMP:</div>
+                            <div id="hud-metrics-container" class="space-y-3">
+                                <!-- Dynamic metrics generated here -->
+                            </div>
+                        </div>
+
+                        <!-- Technical capsule advice notes -->
+                        <div class="mt-auto pt-4 border-t border-titanium-grey/20 flex flex-col gap-2 bg-[#090909] text-left">
+                            <div class="flex items-center gap-2 font-mono text-[10px] text-secondary">
+                                <span class="material-symbols-outlined text-xs">info</span>
+                                <span>NOTA TÉCNICA DEL OPERADOR:</span>
+                            </div>
+                            <p id="hud-notes" class="font-mono text-[11px] text-on-surface-variant/70 leading-relaxed italic">
+                                "Calibración cromática dual para legibilidad perfecta bajo luz directa solar y total descanso ocular nocturno."
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- Foot telemetry text -->
+                    <div class="mt-3 flex justify-between items-center font-mono text-[9px] text-on-surface-variant/40 px-1">
+                        <span class="flex items-center gap-1.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+                            NANO_DECRYPT_AGENT_ACTIVE
+                        </span>
+                        <span>COHESION_INDEX: 99.82%</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- EXPERIENCE HERO IMAGE ATMOSPHERIC PARALLAX SLIDER -->
+    <section id="experience" class="relative min-h-[75vh] flex items-center justify-center overflow-hidden border-t border-b border-titanium-grey/20 select-none scroll-mt-24">
+        <!-- Graphic Image Layers -->
+        <div class="absolute inset-0 z-0">
+            <img alt="Atmospheric martial artwork of Ilia Topuria" class="w-full h-full object-cover opacity-35 scale-105 pointer-events-none filter brightness-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnQUyAw9v2TWkEJIBe28rgUciw_9yzNKpluVO3IQx8tW_AAd-zXsviu6a6DzlqwcsZPokdjjOH5PNcTaHRkQnGeRBr0qa1i_l0LSpyYIlG6VHddhXO7W4a88bLplN2Nf236pQStR4IUtTcowY01Zs2TpeazIocgApeJ6C3wFG_PdoH15C2yQZ8Dr5JseWQTBzCMtszE_8aeNtdCPvfUKiGYC5kDV4JC__LBLZhld7Meb_4hZgSNN3bm84d7uVltX5zFS8StMmF9EKZ" referrerpolicy="no-referrer"/>
+            <div class="absolute inset-0 bg-[#0d0d0d]/80"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0e0e0e] via-transparent to-[#0a0a0a]"></div>
+        </div>
+
+        <div class="relative z-10 text-center max-w-4xl px-4 md:px-12 flex flex-col items-center">
+            <div class="font-headline text-[150px] md:text-[260px] text-secondary/5 leading-none absolute -translate-y-[40px] select-none pointer-events-none">
+                "
+            </div>
+            <div class="flex flex-col items-center">
+                <h2 class="font-headline text-5xl md:text-8xl text-secondary mb-4 text-glow tracking-wider leading-tight font-headline-lg">
+                    NO HAY ATAJOS.<br>HAY DECISIONES.
+                </h2>
+                <div class="w-16 h-[2px] bg-secondary my-6"></div>
+                <p class="font-mono text-sm tracking-[0.25em] text-[#A0A0A0] uppercase">
+                    ILIA TOPURIA — CAMPEÓN DEL MUNDO UFC
+                </p>
+                <div class="font-mono text-[9px] text-white/30 tracking-widest uppercase mt-4 border border-white/5 px-3 py-1 bg-black/45">
+                    FILOSOFÍA DE COMBATE // CAMPEÓN INDISCUTIBLE
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRANSACTION FORM BOOKING MODULE -->
+    <section id="contact" class="py-28 bg-[#000000] border-t border-titanium-grey/15 select-none scroll-mt-24 relative overflow-hidden">
+        
+        <!-- Side aesthetic structural frames -->
+        <div class="absolute top-0 left-0 w-32 h-full border-r border-[#1a1a1a] hidden lg:block text-none"></div>
+        <div class="absolute top-0 right-0 w-32 h-full border-l border-[#1a1a1a] hidden lg:block text-none"></div>
+
+        <div class="max-w-[700px] mx-auto px-6 md:px-12 relative z-10 flex flex-col items-center">
+            
+            <div class="text-center mb-16 max-w-[600px]">
+                <span class="font-mono text-[11px] tracking-[0.2em] text-secondary mb-3 uppercase block font-bold">
+                    PRE-VENTA EXCLUSIVA CON NUMERACIÓN LÁSER
+                </span>
+                <h2 class="font-headline text-5xl md:text-7xl leading-none mb-4 flex flex-col tracking-wide font-headline-lg">
+                    <span class="text-raw-white">EL CAMPEÓN YA TIENE TELÉFONO.</span>
+                    <span class="text-secondary text-glow">¿Y TÚ?</span>
+                </h2>
+                <p class="font-mono text-xs md:text-sm text-on-surface-variant/60 leading-relaxed italic">
+                    Sesiones de producción extremadamente limitadas. Sin demoras artificiales. Adhesión rigurosa por orden estricto de reserva.
+                </p>
+            </div>
+
+            <!-- PORT BOOKING HUB FOR CARD COMPONENT -->
+            <div class="w-full max-w-[480px] bg-[#0c0c0c] border border-titanium-grey/25 p-8 relative min-h-[500px] flex flex-col justify-center">
+                
+                <div class="absolute top-0 right-4 -translate-y-1/2 bg-[#000] px-2 font-mono text-[9px] text-[#A0A0A0] tracking-widest uppercase">
+                    SECURE_FORM_MODULE // SHA-256
+                </div>
+
+                <!-- STATE 1: IDLE FORM -->
+                <form id="booking-form" onsubmit="submitForm(event)" class="space-y-6 flex flex-col text-left">
+                    <div class="relative">
+                        <label class="font-mono text-[10px] text-secondary block tracking-widest mb-1 uppercase">
+                            NOMBRE COMPLETO <span class="text-red-500">*</span>
+                        </label>
+                        <input id="form-name" type="text" required class="w-full bg-[#141414] border-b border-titanium-grey/40 focus:border-secondary focus:bg-[#181818] text-raw-white py-3 px-3 outline-none transition-all font-mono text-xs focus:ring-0 placeholder:text-gray-600 rounded-none border-t-0 border-l-0 border-r-0" placeholder="INTRODUZCA SU NOMBRE"/>
+                    </div>
+
+                    <div class="relative">
+                        <label class="font-mono text-[10px] text-secondary block tracking-widest mb-1 uppercase">
+                            EMAIL DE CONTACTO <span class="text-red-500">*</span>
+                        </label>
+                        <input id="form-email" type="email" required class="w-full bg-[#141414] border-b border-titanium-grey/40 focus:border-secondary focus:bg-[#181818] text-raw-white py-3 px-3 outline-none transition-all font-mono text-xs focus:ring-0 placeholder:text-gray-600 rounded-none border-t-0 border-l-0 border-r-0" placeholder="EJEMPLO@ILIAONE.COM"/>
+                    </div>
+
+                    <!-- Custom capacity select tab buttons -->
+                    <div>
+                        <label class="font-mono text-[10px] text-secondary block tracking-widest mb-2 uppercase">
+                            CAPACIDAD DE DISPOSITIVO <span class="text-on-surface-variant/40">// UFS 4.0</span>
+                        </label>
+                        <div class="grid grid-cols-2 gap-3">
+                            <button type="button" onclick="selectStorage('512GB')" id="tab-512" class="p-3 border font-mono text-xs text-center transition-all duration-300 rounded-none border-secondary bg-secondary/15 text-secondary font-bold">
+                                512 GB <span class="block text-[8px] opacity-70 mt-1 uppercase font-normal">EDICIÓN TITANIO</span>
+                            </button>
+                            <button type="button" onclick="selectStorage('1TB')" id="tab-1t" class="p-3 border font-mono text-xs text-center transition-all duration-300 rounded-none border-titanium-grey/30 text-on-surface-variant/60 hover:text-raw-white hover:border-titanium-grey">
+                                1 TB <span class="block text-[8px] opacity-70 mt-1 uppercase font-normal">EDICIÓN CAMPEÓN</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Custom laser profile engraving -->
+                    <div class="border border-titanium-grey/20 p-4 bg-surface-container-lowest/50">
+                        <div class="flex items-center justify-between">
+                            <div class="text-left">
+                                <span class="font-mono text-[10px] text-secondary block tracking-widest uppercase">
+                                    GRABADO PERSONALIZADO LÁSER
+                                </span>
+                                <span class="font-mono text-[9px] text-[#A0A0A0] leading-none">
+                                    Graba tus iniciales en el perfil de titanio (Gratuito)
+                                </span>
+                            </div>
+                            <input id="engraving-checkbox" type="checkbox" onchange="toggleEngraving(event)" class="w-4 h-4 text-secondary bg-[#111] border-titanium-grey/40 focus:ring-0 focus:ring-offset-0 rounded-none"/>
+                        </div>
+
+                        <div id="engraving-panel" class="hidden overflow-hidden mt-3 text-left">
+                            <input id="form-initials" type="text" maxlength="3" oninput="previewEngraving(event)" class="w-full bg-[#1c1c1c] border-b border-secondary/60 focus:border-secondary text-raw-white py-2 px-3 outline-none font-mono text-xs uppercase rounded-none placeholder:text-gray-600 border-t-0 border-l-0 border-r-0" placeholder="MÁXIMO 3 INICIALES (E.G. 'I.T')"/>
+                            <div id="engraving-preview-txt" class="mt-2 text-center p-2 border border-dashed border-secondary/25 bg-[#201d16] font-mono text-[9px] text-secondary tracking-widest hidden">
+                                VISTA PREVIA CHASSIS: [ ILIA - I.T - 0025 ]
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="w-full bg-secondary text-background font-headline text-2xl py-5 tracking-wider hover:bg-raw-white transition-all duration-300 flex items-center justify-center gap-3 active:scale-95 outline-none font-headline-md font-normal">
+                        RESERVAR TU ILIA ONE
+                        <span class="material-symbols-outlined">send</span>
+                    </button>
+                </form>
+
+                <!-- STATE 2: METRIC INITIATION LOGS SIMULATION -->
+                <div id="booking-submitting" class="hidden font-mono text-xs text-[#20e060] flex flex-col space-y-3 px-2 py-4 text-left">
+                    <div class="flex items-center gap-2 mb-2">
+                        <span class="w-2.5 h-2.5 bg-[#20e060] rounded-full animate-ping"></span>
+                        <span class="font-bold tracking-widest uppercase text-raw-white">DURABLE_LEDGER_TRANSACTION: PROCESSING</span>
+                    </div>
+                    <div id="console-logs-container" class="bg-[#050505] p-4 border border-[#20e060]/20 min-h-[180px] font-mono text-[10px] space-y-2 overflow-y-auto">
+                        <!-- Dynamic terminal logs are populated here -->
+                    </div>
+                    <div class="text-center pt-4">
+                        <span class="text-[10px] text-on-surface-variant/50 uppercase">COMUNICACIÓN SEGURA DE DOBLE ENCRIPTACIÓN</span>
+                    </div>
+                </div>
+
+                <!-- STATE 3: BOOKING INVOICE AND RECEIPT -->
+                <div id="booking-success" class="hidden flex flex-col items-center text-center p-2">
+                    <div class="w-12 h-12 border border-secondary bg-secondary/10 flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined text-secondary text-2xl">verified</span>
+                    </div>
+                    <h3 class="font-headline text-3xl text-raw-white tracking-widest uppercase mb-1 font-headline-md">
+                        PRE-RESERVA ADJUDICADA
+                    </h3>
+                    <span class="font-mono text-xs text-secondary mb-6 tracking-wide">
+                        SU MATRÍCULA SE REGISTRÓ CON ÉXITO
+                    </span>
+
+                    <div class="w-full bg-[#111] border border-dashed border-titanium-grey/40 p-4 font-mono text-[11px] text-left divide-y divide-white/5 space-y-3 mb-6">
+                        <div class="flex justify-between pb-1 text-white/50 border-0">
+                            <span>DOCUMENTID:</span>
+                            <span id="receipt-id" class="text-raw-white font-bold font-mono">ILIA-ONE-A83BD2</span>
+                        </div>
+                        <div class="flex justify-between pt-2">
+                            <span>TITULAR:</span>
+                            <span id="receipt-name" class="text-raw-white uppercase font-bold">ILIA TOPURIA</span>
+                        </div>
+                        <div class="flex justify-between pt-2">
+                            <span>EMAIL:</span>
+                            <span id="receipt-email" class="text-raw-white">ILIA@ILIAONE.COM</span>
+                        </div>
+                        <div class="flex justify-between pt-2">
+                            <span>HARDWARE:</span>
+                            <span id="receipt-hardware" class="text-secondary">512GB // NEGRO MATE</span>
+                        </div>
+                        <div id="receipt-engraving-row" class="flex justify-between pt-2 hidden">
+                            <span>GRABADO RECTO:</span>
+                            <span id="receipt-engraving-value" class="text-secondary">"I.T"</span>
+                        </div>
+                        <div class="flex justify-between pt-2">
+                            <span>REGISTRO:</span>
+                            <span id="receipt-sequence" class="text-raw-white">SEQUENCE_#42/50</span>
+                        </div>
+                    </div>
+
+                    <p class="font-mono text-[10px] text-on-surface-variant/60 leading-relaxed mb-6">
+                        Hemos enviado un token de confirmación para fijar el canje de pre-reserva una vez que las piezas de titanio completen su forjado final.
+                    </p>
+
+                    <button onclick="resetBookingForm()" class="font-mono text-xs text-secondary hover:text-raw-white underline tracking-widest uppercase bg-transparent border-none cursor-pointer">
+                        RESERVAR OTRA MATRÍCULA
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER WITH REAL SATELLITE STATISTICS -->
+    <footer class="bg-[#0a0a0a] border-t border-titanium-grey/25 py-16 text-on-surface relative z-10 selection:bg-raw-white selection:text-black">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-16">
+            
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:items-center">
+                <div class="md:col-span-4 flex flex-col items-start text-left">
+                    <span class="font-headline text-3xl tracking-[0.2em] text-secondary font-headline-lg">ILIA ONE</span>
+                    <span class="font-mono text-[10px] text-on-surface-variant/45 tracking-[0.1em] mt-1">
+                        LIMITED EDITION CHASSIS INT.
+                    </span>
+                </div>
+
+                <div class="md:col-span-4 flex justify-center text-center">
+                    <span class="font-mono text-[10px] text-on-surface-variant/45 leading-relaxed tracking-wider">
+                        © 2026 ILIA ONE. PRECISIÓN INDISCUTIBLE. <br>
+                        FORJADO EN EL OCTÁGONO PARA COMBATIENTES SÓLIDOS.
+                    </span>
+                </div>
+
+                <div class="md:col-span-4 flex flex-col sm:flex-row gap-4 sm:gap-6 justify-start md:justify-end text-right">
+                    <a href="#" class="font-mono text-[10px] text-on-surface-variant/50 hover:text-secondary tracking-widest transition-colors uppercase">PRIVACIDAD</a>
+                    <a href="#" class="font-mono text-[10px] text-on-surface-variant/50 hover:text-secondary tracking-widest transition-colors uppercase">TÉRMINOS</a>
+                    <a href="#" class="font-mono text-[10px] text-on-surface-variant/50 hover:text-secondary tracking-widest transition-colors uppercase flex items-center gap-1 justify-end">
+                        AUTENTICIDAD UFC
+                        <span class="material-symbols-outlined text-[10px]">open_in_new</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-white/5 flex flex-col sm:flex-row justify-between items-center gap-4 text-center font-mono text-[9px] text-[#555]">
+                <span>SYSTEM STATE: RUNNING (GITHUB_PAGES)</span>
+                <span>ENCRYPT INTEGRITY CHECK: PASS_X72B</span>
+                <span>DESIGN SYSTEM: ELITE BRUTALISM</span>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE SCRIPTS -->
+    <script>
+        // 1. SPECIFICATIONS TABLE DATA & MANAGEMENT
+        const specItems = [
+            {
+                id: 'pantalla',
+                label: 'PANTALLA',
+                value: '6.7" AMOLED 120Hz',
+                icon: 'visibility',
+                description: 'Panel LTPO ultrabrillante con atenuación de alta frecuencia y cristal blindado de nanocristales.',
+                title: 'INGENIERÍA VISUAL',
+                metrics: [
+                    { name: 'Brillo Pico', val: '2800 NITS' },
+                    { name: 'Refresco', val: '1 Hz - 120 Hz' },
+                    { name: 'Resolución', val: 'QHD+ (3120 x 1440)' }
+                ],
+                notes: 'Calibración cromática dual para legibilidad perfecta bajo luz directa solar y total descanso ocular nocturno.'
+            },
+            {
+                id: 'procesador',
+                label: 'PROCESADOR',
+                value: 'ILIA CHIP A1',
+                icon: 'cpu',
+                description: 'Silicona con litografía de 4nm con aceleradores de inteligencia artificial dedicados de alta eficiencia.',
+                title: 'NÚCLEO NEURONAL',
+                metrics: [
+                    { name: 'GPU Cores', val: '12 CORE EXTREME' },
+                    { name: 'NPU Ops', val: '38 TOPS AI ENGINE' },
+                    { name: 'Frecuencia', val: '3.49 GHz ULTRA' }
+                ],
+                notes: 'Optimizado para latencia infinitesimal en ejecución local de agentes de IA y procesamiento fotográfico computacional.'
+            },
+            {
+                id: 'camara',
+                label: 'CÁMARA',
+                value: 'TRIPLE 200MP',
+                icon: 'photo_camera',
+                description: 'Captura cinematográfica multicapa con estabilización giroscópica activa de grado profesional.',
+                title: 'MONITOR SENSOR',
+                metrics: [
+                    { name: 'Principal', val: '200 MP f/1.69' },
+                    { name: 'Zoom Óptico', val: '5X TELEOBJETIVO' },
+                    { name: 'Macro/Wide', val: '48 MP f/2.2' }
+                ],
+                notes: 'Lentes revestidas con capas antirreflejantes para capturar detalles en condiciones de total oscuridad.'
+            },
+            {
+                id: 'material',
+                label: 'MATERIAL',
+                value: 'TITANIO GRADO 5',
+                icon: 'hardware',
+                description: 'Aleación Ti-6Al-4V utilizada en aeronáutica por su imbatible relación de resistencia y ligereza.',
+                title: 'TENSADO MECÁNICO',
+                metrics: [
+                    { name: 'Chasis Ext.', val: 'ALEACIÓN GRADO 5' },
+                    { name: 'Núcleo Int.', val: 'ALUMINIO 100% RECL.' },
+                    { name: 'Acabado', val: 'BORDES MECANIZADOS' }
+                ],
+                notes: 'Alta cohesión estructural capaz de disipar el calor interno 3x más rápido que aleaciones de acero comunes.'
+            },
+            {
+                id: 'bateria',
+                label: 'BATERÍA',
+                value: '5200mAh',
+                icon: 'battery_charging_full',
+                description: 'Celda híbrida de ánodo de silicio-carbono que incrementa la densidad de carga por unidad de volumen.',
+                title: 'AUTONOMÍA ACTIVA',
+                metrics: [
+                    { name: 'Carga por Cable', val: '90W HIPERCARGA' },
+                    { name: 'Carga Inalám.', val: '50W QI SECURE' },
+                    { name: 'Tiempo de Carga', val: '0% A 100% EN 28 MIN' }
+                ],
+                notes: 'Algoritmo de carga adaptativo para prolongar el estado de salud de la batería por más de 1600 ciclos completos.'
+            },
+            {
+                id: 'acabado',
+                label: 'ACABADO',
+                value: 'PATRÓN TRIBAL',
+                icon: 'explore',
+                description: 'Grabado micro-láser con textura tridimensional inspirada en la herencia de combate de Ilia Topuria.',
+                title: 'ESTÉTICA MARCIAL',
+                metrics: [
+                    { name: 'Patrón', val: 'LASER MICRO-ETCHING' },
+                    { name: 'Ajuste', val: 'ALINEACIÓN MATRIZ 3D' },
+                    { name: 'Grip', val: 'TECNOLOGÍA GHOSTGRIP' }
+                ],
+                notes: 'Inmunes a huellas dactilares y desgaste por fricción. Su acabado simula las cuerdas del octágono.'
+            },
+            {
+                id: 'resistencia',
+                label: 'RESISTENCIA',
+                value: 'IP68',
+                icon: 'shield',
+                description: 'Hermetismo absoluto contra micropartículas sólidas e inmersiones subacuáticas de alta presión.',
+                title: 'BLINDAJE TOTAL',
+                metrics: [
+                    { name: 'Inmersión', val: 'HASTA 4 METROS' },
+                    { name: 'Tiempo', val: '30 MINUTOS MAX' },
+                    { name: 'Polvo', val: 'HERMÉTICO CERTIFICADO' }
+                ],
+                notes: 'Capas de sellado polímero que neutralizan la entrada de partículas líquidas o salinas degradantes.'
+            },
+            {
+                id: 'almacenamiento',
+                label: 'ALMACENAMIENTO',
+                value: '512GB / 1TB',
+                icon: 'hard_drive',
+                description: 'Módulos UFS 4.0 ultrarrápidos con tasas de lectura secuencial masivas sin cuellos de botella.',
+                title: 'ALMACENAJE FLASH',
+                metrics: [
+                    { name: 'Velocidad', val: 'HASTA 4200 MB/S' },
+                    { name: 'RAM', val: '16GB LPDDR5X' },
+                    { name: 'Ancho de Banda', val: '8.5 GBPS ULTRA' }
+                ],
+                notes: 'Permite abrir juegos pesados e iniciar herramientas de edición de video 4K instantáneamente.'
+            },
+            {
+                id: 'color',
+                label: 'COLOR',
+                value: 'NEGRO MATE',
+                icon: 'palette',
+                description: 'Coloración por anodizado electroquímico de óxido grueso de titanio con microrrugosidad táctil.',
+                title: 'MATIZ REVESTIDO',
+                metrics: [
+                    { name: 'Tono Principal', val: 'OCTAGON BLACK' },
+                    { name: 'Tratamiento', val: 'ANODIZADO SÓLIDO' },
+                    { name: 'Dureza', val: '7H ESCALA DE MOHS' }
+                ],
+                notes: 'Evita los microarañazos cotidianos y proporciona una experiencia sedosa al sostener el dispositivo.'
+            }
+        ];
+
+        // Draw rows
+        function renderSpecsTable() {
+            const container = document.getElementById('spec-rows-container');
+            container.innerHTML = specItems.map((item, index) => {
+                return `
+                    <button
+                        onclick="activateSpec('${item.id}')"
+                        id="spec-row-${item.id}"
+                        class="w-full flex items-center justify-between p-5 text-left transition-all duration-300 relative overflow-hidden group outline-none border-l-2 border-transparent hover:bg-surface-container-lowest/40"
+                    >
+                        <div class="absolute inset-0 bg-gradient-to-r from-secondary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <div class="flex items-center gap-4 relative z-10">
+                            <span id="spec-icon-${item.id}" class="material-symbols-outlined text-[15px] text-on-surface-variant/40 group-hover:text-secondary/70 transition-colors">
+                                ${item.icon}
+                            </span>
+                            <span class="font-mono text-xs tracking-widest text-on-surface-variant/70 group-hover:text-raw-white transition-colors">
+                                ${item.label}
+                            </span>
+                        </div>
+                        <div class="relative z-10 flex items-center gap-2">
+                            <span class="font-mono text-xs md:text-sm tracking-wide text-on-surface-variant">
+                                ${item.value}
+                            </span>
+                            <span class="material-symbols-outlined text-sm text-on-surface-variant/30 group-hover:translate-x-1 transition-transform">
+                                chevron_right
+                            </span>
+                        </div>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        // Handle Active Selection
+        function activateSpec(id) {
+            // Remove active classes
+            specItems.forEach(item => {
+                const el = document.getElementById(`spec-row-${item.id}`);
+                const icon = document.getElementById(`spec-icon-${item.id}`);
+                if (el) {
+                    el.classList.remove('bg-[#161514]', 'border-l-secondary');
+                    el.classList.add('border-l-transparent');
+                }
+                if (icon) {
+                    icon.classList.remove('text-secondary');
+                    icon.classList.add('text-on-surface-variant/40');
+                }
+            });
+
+            // Add active styles to new selected specs
+            const activeRow = document.getElementById(`spec-row-${id}`);
+            const activeIcon = document.getElementById(`spec-icon-${id}`);
+            if (activeRow) {
+                activeRow.classList.add('bg-[#161514]', 'border-l-secondary');
+                activeRow.classList.remove('border-l-transparent');
+            }
+            if (activeIcon) {
+                activeIcon.classList.add('text-secondary');
+                activeIcon.classList.remove('text-on-surface-variant/40');
+            }
+
+            // Update details HUD card
+            const selectedSpec = specItems.find(item => item.id === id);
+            if (selectedSpec) {
+                document.getElementById('hud-icon').textContent = selectedSpec.icon;
+                document.getElementById('hud-title').textContent = selectedSpec.title;
+                document.getElementById('hud-description').textContent = selectedSpec.description;
+                document.getElementById('hud-notes').textContent = selectedSpec.notes;
+                document.getElementById('hud-sn').textContent = `S/N: ILIA-0${specItems.indexOf(selectedSpec) + 1}`;
+
+                // Update metrics grid inside HUD
+                const metricsContainer = document.getElementById('hud-metrics-container');
+                metricsContainer.innerHTML = selectedSpec.metrics.map(metric => `
+                    <div class="flex justify-between items-center text-xs border-b border-titanium-grey/10 pb-1.5 last:border-0 last:pb-0">
+                        <span class="font-mono text-on-surface-variant/60">${metric.name}</span>
+                        <span class="font-mono font-bold text-raw-white text-right">${metric.val}</span>
+                    </div>
+                `).join('');
+            }
+        }
+
+
+        // 2. SCROLL NARRATIVE CONTROLLER & WEBCODECS RENDERER
+        const webpUrl = "https://csvbowexhnevprimhiwf.supabase.co/storage/v1/object/public/Ilia/intro.webp";
+        let decodedFrames = [];
+        let framesCount = 0;
+        let activeDecodePhase = true;
+        const canvas = document.getElementById('scroll-canvas');
+        const fallbackImg = document.getElementById('fallback-img');
+
+        // Check WebCodecs and load source format
+        async function initNarrativeRenderer() {
+            const hasWebCodecs = 'ImageDecoder' in window;
+            const loaderOverlay = document.getElementById('loader-overlay');
+            const loaderBar = document.getElementById('loader-bar');
+            const loaderPct = document.getElementById('loader-pct');
+
+            if (!hasWebCodecs) {
+                console.warn("WebCodecs not supported. Sourced background fallback images.");
+                loaderOverlay.classList.add('hidden');
+                canvas.classList.add('hidden');
+                fallbackImg.classList.remove('hidden');
+                return;
+            }
+
+            try {
+                // Fetch WebP asset
+                const response = await fetch(webpUrl);
+                if (!response.ok) throw new Error("HTTP connection failed");
+
+                const totalBytes = parseInt(response.headers.get('content-length') || '0', 10);
+                const reader = response.body.getReader();
+                let downloadedBytes = 0;
+                const chunks = [];
+
+                while (true) {
+                    const { done, value } = await reader.read();
+                    if (done) break;
+
+                    if (value) {
+                        chunks.push(value);
+                        downloadedBytes += value.length;
+                        if (totalBytes > 0) {
+                            // Download stage is first 50%
+                            const dlPct = Math.round((downloadedBytes / totalBytes) * 50);
+                            loaderBar.style.width = `${dlPct}%`;
+                            loaderPct.textContent = `${dlPct}%`;
+                        }
+                    }
+                }
+
+                // Concatenate final array buffer
+                const fullBuffer = new Uint8Array(downloadedBytes);
+                let writeOffset = 0;
+                for (const chunk of chunks) {
+                    fullBuffer.set(chunk, writeOffset);
+                    writeOffset += chunk.length;
+                }
+
+                // Feed WebCodecs ImageDecoder
+                const decoder = new window.ImageDecoder({
+                    data: fullBuffer.buffer,
+                    type: 'image/webp'
+                });
+
+                await decoder.tracks.ready;
+                const track = decoder.tracks.selectedTrack;
+                framesCount = track.frameCount;
+
+                if (framesCount === 0) throw new Error("Null frame duration data");
+
+                // Sequentially decode each Frame
+                for (let i = 0; i < framesCount; i++) {
+                    if (!activeDecodePhase) break;
+
+                    const decoded = await decoder.decode({ frameIndex: i });
+                    const bitmap = await createImageBitmap(decoded.image);
+                    decodedFrames.push(bitmap);
+                    decoded.image.close(); // Prevent catastrophic browser memory leak!
+
+                    // Decode is remainder 50%
+                    const decPct = 50 + Math.round((i / framesCount) * 50);
+                    loaderBar.style.width = `${decPct}%`;
+                    loaderPct.textContent = `${decPct}%`;
+                }
+
+                // Clean and show interactive canvas
+                loaderOverlay.classList.add('hidden');
+                canvas.classList.remove('hidden');
+                fallbackImg.classList.add('hidden');
+
+                // Draw initial scene frame
+                resizeCanvas();
+                paintFrame(0);
+
+            } catch (err) {
+                console.error("Frame Decoder error:", err);
+                loaderOverlay.classList.add('hidden');
+                canvas.classList.add('hidden');
+                fallbackImg.classList.remove('hidden');
+            }
+        }
+
+        // Draw selected frame bitmap on canvas with Contain cover algorithm
+        function paintFrame(progress) {
+            if (decodedFrames.length === 0) return;
+            const ctx = canvas.getContext('2d');
+            if (!ctx) return;
+
+            const frameIndex = Math.min(Math.max(Math.floor(progress * (framesCount - 1)), 0), framesCount - 1);
+            const bitmap = decodedFrames[frameIndex];
+            if (!bitmap) return;
+
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            const imgW = bitmap.width;
+            const imgH = bitmap.height;
+            const canvasW = canvas.width;
+            const canvasH = canvas.height;
+
+            const imgRatio = imgW / imgH;
+            const canvasRatio = canvasW / canvasH;
+
+            let drawW = canvasW;
+            let drawH = canvasH;
+            let offsetLeft = 0;
+            let offsetTop = 0;
+
+            if (canvasRatio > imgRatio) {
+                // Wide layout -> scale height, offset width sides
+                drawH = canvasH;
+                drawW = canvasH * imgRatio;
+                offsetLeft = (canvasW - drawW) / 2;
+            } else {
+                // Tall layout -> scale width, offset height bounds
+                drawW = canvasW;
+                drawH = canvasW / imgRatio;
+                offsetTop = (canvasH - drawH) / 2;
+            }
+
+            ctx.drawImage(bitmap, 0, 0, imgW, imgH, offsetLeft, offsetTop, drawW, drawH);
+        }
+
+        // Window resize listeners for Canvas
+        function resizeCanvas() {
+            if (!canvas || canvas.classList.contains('hidden')) return;
+            const dpr = window.devicePixelRatio || 1;
+            const parent = canvas.parentElement;
+            if (!parent) return;
+
+            const rect = parent.getBoundingClientRect();
+            canvas.width = rect.width * dpr;
+            canvas.height = rect.height * dpr;
+            
+            // Repaint actual active frame
+            const container = document.getElementById('concepto');
+            const totalScroll = container.scrollHeight - window.innerHeight;
+            const scrolledY = -container.getBoundingClientRect().top;
+            const currentPct = Math.min(Math.max(scrolledY / totalScroll, 0), 1);
+            paintFrame(currentPct);
+        }
+
+
+        // 3. PAGE SCROLLING & NARRATIVE MANAGEMENT
+        let currentPhase = 0;
+
+        window.addEventListener('scroll', () => {
+            // Darken topbar
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.remove('border-transparent', 'py-5');
+                nav.classList.add('bg-[#0a0a0a]/95', 'backdrop-blur-md', 'border-titanium-grey/40', 'py-3', 'shadow-[0_4px_30px_rgba(0,0,0,0.8)]');
+            } else {
+                nav.classList.remove('bg-[#0a0a0a]/95', 'backdrop-blur-md', 'border-titanium-grey/40', 'py-3', 'shadow-[0_4px_30px_rgba(0,0,0,0.8)]');
+                nav.classList.add('border-transparent', 'py-5');
+            }
+
+            // Map Scroll and Draw to Canvas
+            const container = document.getElementById('concepto');
+            if (container) {
+                const rect = container.getBoundingClientRect();
+                const totalScroll = container.scrollHeight - window.innerHeight;
+                const scrolledY = -rect.top;
+                const currentPct = Math.min(Math.max(scrolledY / totalScroll, 0), 1);
+
+                // Paint decoded frames using GPU-RAF
+                requestAnimationFrame(() => {
+                    paintFrame(currentPct);
+                    
+                    // Update scroll stats in sidebar
+                    document.getElementById('narrative-progress-bar').style.width = `${currentPct * 100}%`;
+                    document.getElementById('narrative-progress-text').textContent = `${Math.round(currentPct * 100)}%`;
+
+                    // Handle fade in scroll helper
+                    const scrollIndicator = document.getElementById('scroll-indicator');
+                    if (currentPct > 0.08) {
+                        scrollIndicator.classList.add('opacity-0');
+                    } else {
+                        scrollIndicator.classList.remove('opacity-0');
+                    }
+
+                    // Handle active Narrative phases (0, 1, 2)
+                    let activePhase = 0;
+                    if (currentPct >= 0.35 && currentPct < 0.70) {
+                        activePhase = 1;
+                    } else if (currentPct >= 0.70) {
+                        activePhase = 2;
+                    }
+
+                    if (activePhase !== currentPhase) {
+                        switchNarrativeBlock(activePhase);
+                        currentPhase = activePhase;
+                    }
+                });
+            }
+        }, { passive: true });
+
+        // Phase transitions with aesthetic timings
+        function switchNarrativeBlock(targetPhase) {
+            const phases = [0, 1, 2];
+            phases.forEach(p => {
+                const block = document.getElementById(`phase-${p}`);
+                if (p === targetPhase) {
+                    block.classList.remove('hidden');
+                    // Stagger and reveal
+                    setTimeout(() => {
+                        block.classList.remove('opacity-0', 'translate-y-4');
+                        block.classList.add('opacity-100', 'translate-y-0');
+                    }, 50);
+                } else {
+                    block.classList.add('opacity-0', 'translate-y-4');
+                    block.classList.remove('opacity-100', 'translate-y-0');
+                    // Hide after animation concludes
+                    setTimeout(() => {
+                        block.classList.add('hidden');
+                    }, 250);
+                }
+            });
+        }
+
+        // Smooth scroll offsets to target element
+        function scrollToSection(id) {
+            const elem = document.getElementById(id);
+            if (elem) {
+                const offset = 80; // height of sticking header bar
+                const elementPosition = elem.getBoundingClientRect().top + window.pageYOffset;
+                const offsetPosition = elementPosition - offset;
+
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: 'smooth'
+                });
+            }
+        }
+
+
+        // 4. BOOKING TRANSACTIONS FORM CONTROLLER
+        let selectedStorageOption = '512GB';
+
+        function selectStorage(capacity) {
+            selectedStorageOption = capacity;
+            const tab512 = document.getElementById('tab-512');
+            const tab1t = document.getElementById('tab-1t');
+
+            if (capacity === '512GB') {
+                tab512.className = "p-3 border font-mono text-xs text-center transition-all duration-300 rounded-none border-secondary bg-secondary/15 text-secondary font-bold";
+                tab1t.className = "p-3 border font-mono text-xs text-center transition-all duration-300 rounded-none border-titanium-grey/30 text-on-surface-variant/60 hover:text-raw-white hover:border-titanium-grey";
+            } else {
+                tab1t.className = "p-3 border font-mono text-xs text-center transition-all duration-300 rounded-none border-secondary bg-secondary/15 text-secondary font-bold";
+                tab512.className = "p-3 border font-mono text-xs text-center transition-all duration-300 rounded-none border-titanium-grey/30 text-on-surface-variant/60 hover:text-raw-white hover:border-titanium-grey";
+            }
+        }
+
+        function toggleEngraving(e) {
+            const panel = document.getElementById('engraving-panel');
+            if (e.target.checked) {
+                panel.classList.remove('hidden');
+            } else {
+                panel.classList.add('hidden');
+                document.getElementById('form-initials').value = '';
+                document.getElementById('engraving-preview-txt').classList.add('hidden');
+            }
+        }
+
+        function previewEngraving(e) {
+            const previewTxt = document.getElementById('engraving-preview-txt');
+            const val = e.target.value.trim().toUpperCase();
+            if (val) {
+                previewTxt.textContent = `VISTA PREVIA CHASSIS: [ ILIA - ${val} - 0025 ]`;
+                previewTxt.classList.remove('hidden');
+            } else {
+                previewTxt.classList.add('hidden');
+            }
+        }
+
+        const delay = (ms) => new Promise(resolve => setTimeout(resolve, ms));
+
+        // Metrical ledger submit emulator
+        async function submitForm(event) {
+            event.preventDefault();
+            const name = document.getElementById('form-name').value.trim();
+            const email = document.getElementById('form-email').value.trim();
+            const initials = document.getElementById('form-initials').value.trim().toUpperCase();
+            const engravingChecked = document.getElementById('engraving-checkbox').checked;
+
+            if (!name || !email) return;
+
+            const formElem = document.getElementById('booking-form');
+            const submittingConsole = document.getElementById('booking-submitting');
+            const successOverlay = document.getElementById('booking-success');
+            const logsContainer = document.getElementById('console-logs-container');
+
+            formElem.classList.add('hidden');
+            submittingConsole.classList.remove('hidden');
+            logsContainer.innerHTML = '';
+
+            // Generate diagnostic simulation metrics
+            const traceLogs = [
+                "ESTABLECIENDO CONEXIÓN CON SERVIDORES DE ASIGNACIÓN...",
+                "VERIFICANDO DISPONIBILIDAD DE BANCO (EDICIÓN LIMITADA IMEDIATA)...",
+                `SLOT ENCONTRADO EN SECCIÓN: ILIA_${selectedStorageOption === '1TB' ? 'ULTIMATE' : 'TITANIUM'}`,
+                engravingChecked && initials 
+                    ? `PROGRAMANDO PERSONALIZACIÓN MICRO-LÁSER: "${initials}"`
+                    : "OMITIENDO GRABADO PERSONALIZADO...",
+                "CODIFICANDO EXCLUSIVIDAD DE MATRÍCULA QR...",
+                "PRE-RESERVA ADHERIDA AL REGISTRO DURADERO DE ILIA ONE."
+            ];
+
+            // Render sequentially
+            for (let i = 0; i < traceLogs.length; i++) {
+                await delay(600);
+                const logLine = document.createElement('div');
+                logLine.className = 'flex items-start gap-1 pb-1 border-b border-[#111] animate-pulse';
+                logLine.innerHTML = `<span class="text-secondary select-none">❯</span><span>${traceLogs[i]}</span>`;
+                logsContainer.appendChild(logLine);
+                logsContainer.scrollTop = logsContainer.scrollHeight;
+            }
+
+            await delay(500);
+
+            // Populate Invoice values
+            const receiptHex = `ILIA-ONE-${Math.floor(Math.random() * 0xffffff).toString(16).toUpperCase().padStart(6, '0')}`;
+            document.getElementById('receipt-id').textContent = receiptHex;
+            document.getElementById('receipt-name').textContent = name;
+            document.getElementById('receipt-email').textContent = email;
+            document.getElementById('receipt-hardware').textContent = `${selectedStorageOption} // NEGRO MATE`;
+            
+            if (engravingChecked && initials) {
+                document.getElementById('receipt-engraving-row').classList.remove('hidden');
+                document.getElementById('receipt-engraving-value').textContent = `"${initials}"`;
+            } else {
+                document.getElementById('receipt-engraving-row').classList.add('hidden');
+            }
+
+            document.getElementById('receipt-sequence').textContent = `SEQUENCE_#${Math.floor(Math.random() * 49) + 1}/50`;
+
+            // Display success
+            submittingConsole.classList.add('hidden');
+            successOverlay.classList.remove('hidden');
+        }
+
+        function resetBookingForm() {
+            document.getElementById('form-name').value = '';
+            document.getElementById('form-email').value = '';
+            document.getElementById('form-initials').value = '';
+            document.getElementById('engraving-checkbox').checked = false;
+            document.getElementById('engraving-panel').classList.add('hidden');
+            document.getElementById('engraving-preview-txt').classList.add('hidden');
+
+            document.getElementById('booking-success').classList.add('hidden');
+            document.getElementById('booking-form').classList.remove('hidden');
+
+            selectStorage('512GB');
+        }
+
+
+        // On Window initialization
+        window.addEventListener('resize', resizeCanvas);
+        window.addEventListener('load', () => {
+            renderSpecsTable();
+            activateSpec('pantalla'); // Highlight primary visual specifications row
+            initNarrativeRenderer();
+        });
+    </script>
+</body>
+</html>
